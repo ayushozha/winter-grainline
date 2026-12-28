@@ -1,0 +1,17 @@
+{
+  "name": "winter-grainline",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Fit a cut list around defects in a leftover sheet and check each placement before marking the material.",
+  "homepage": "https://winterlabs.srv1165436.hstgr.cloud/grainline/",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test projects/grainline/planner.test.mjs",
+    "start": "python -m http.server 8090 --bind 127.0.0.1 --directory dist",
+    "e2e": "python test/flows.py grainline"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
